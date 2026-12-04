@@ -1,0 +1,1321 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>浴室偶遇农民工大叔_城市公共浴室真实记录_打工者生活影像</title>
+<meta name="description" content="浴见影像官方网站，专注城市公共浴室与打工者生活的原创纪实视频品牌，用高清影像记录浴室偶遇农民工大叔等真实故事，深耕基层人物内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2e2a'/%3E%3Ccircle cx='26' cy='26' r='9' fill='%23f4b942'/%3E%3Cpath d='M12 52c4-12 12-18 22-18s18 6 22 18z' fill='%23e8f1ee'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0f2e2a;
+  --ink-2:#1c4a43;
+  --paper:#f4f1e8;
+  --paper-2:#e8f1ee;
+  --leaf:#2f6b5e;
+  --clay:#b5763f;
+  --amber:#e0a233;
+  --line:rgba(15,46,42,.16);
+  --radius:18px;
+  --shadow:0 14px 34px rgba(15,46,42,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:132px}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em}
+h2{font-size:clamp(1.5rem,2.6vw,2.05rem)}
+h3{font-size:1.1rem}
+p{font-size:.97rem}
+.muted{color:rgba(15,46,42,.62)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--clay);font-weight:700;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--clay)}
+
+/* ===== S1 吸顶公告 + 页头 ===== */
+.sticky-top{position:sticky;top:0;z-index:120}
+.notice{
+  background:var(--ink);
+  color:#e9f2ef;
+  font-size:.82rem;
+  padding:.55rem 0;
+}
+.notice .wrap{display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}
+.notice .tag{
+  background:var(--amber);color:var(--ink);
+  font-size:.7rem;font-weight:800;letter-spacing:.1em;
+  padding:.12rem .5rem;border-radius:4px;flex:none;
+}
+.notice p{font-size:.82rem;color:#d8e6e2}
+.notice button{
+  margin-left:auto;font-size:.75rem;color:var(--amber);
+  border-bottom:1px dashed rgba(224,162,51,.6);padding-bottom:1px;
+}
+header.site{
+  background:rgba(244,241,232,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.headbar{display:flex;align-items:center;gap:1.2rem;padding:.85rem 0}
+.brand{display:flex;align-items:center;gap:.65rem;flex:none}
+.brand .mark{width:38px;height:38px;border-radius:10px;overflow:hidden;flex:none}
+.brand b{font-size:1.06rem;letter-spacing:.04em;display:block}
+.brand span{font-size:.68rem;letter-spacing:.18em;color:var(--leaf);font-weight:600}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:1.15rem;list-style:none;font-size:.9rem;font-weight:600}
+nav.main a{padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main a:hover{border-bottom-color:var(--clay);color:var(--leaf)}
+.head-tools{display:flex;align-items:center;gap:.6rem}
+.search{
+  display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .5rem .32rem .8rem;
+}
+.search input{
+  border:none;outline:none;background:none;width:130px;
+  font-size:.85rem;color:var(--ink);
+}
+.search input::placeholder{color:rgba(15,46,42,.4)}
+.search button{
+  background:var(--leaf);color:#fff;border-radius:999px;
+  padding:.22rem .7rem;font-size:.78rem;font-weight:600;
+}
+.btn-ghost{
+  border:1px solid var(--ink);border-radius:999px;
+  padding:.42rem 1rem;font-size:.82rem;font-weight:700;
+  transition:.2s;
+}
+.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+.burger{display:none;width:42px;height:38px;border-radius:10px;border:1px solid var(--line);align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.burger i{width:18px;height:2px;background:var(--ink);display:block;transition:.2s}
+#searchHint{
+  display:none;font-size:.8rem;background:#fffdf5;border:1px solid var(--amber);
+  border-radius:10px;padding:.5rem .8rem;margin-bottom:.6rem;color:var(--ink-2);
+}
+@media(max-width:900px){
+  .burger{display:flex}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;
+    background:var(--paper);border-bottom:1px solid var(--line);
+    padding:.8rem 4vw 1.1rem;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{display:block;padding:.55rem 0;border-bottom:1px solid var(--line)}
+  .search input{width:96px}
+  .btn-ghost{display:none}
+  .headbar{flex-wrap:wrap;position:relative}
+}
+
+/* ===== HERO 5:5 大幅图文 ===== */
+.hero{padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3.2rem)}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,3.5vw,3rem);align-items:center}
+.hero-copy h1{font-size:clamp(1.85rem,3.9vw,3rem);letter-spacing:.02em}
+.hero-copy h1 em{font-style:normal;color:var(--leaf);position:relative}
+.hero-copy h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.05em;height:.28em;
+  background:rgba(224,162,51,.38);z-index:-1;
+}
+.hero-copy .lead{margin-top:1rem;font-size:1.02rem;color:var(--ink-2);max-width:34em}
+.hero-copy .intro{margin-top:.9rem;font-size:.92rem;color:rgba(15,46,42,.72);max-width:36em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn-primary{
+  background:var(--leaf);color:#fff;border-radius:999px;
+  padding:.66rem 1.4rem;font-size:.9rem;font-weight:700;
+  box-shadow:0 8px 18px rgba(47,107,94,.28);transition:.2s;
+}
+.btn-primary:hover{transform:translateY(-2px);background:var(--ink-2)}
+.btn-line{
+  border:1.5px solid var(--ink);border-radius:999px;
+  padding:.6rem 1.3rem;font-size:.9rem;font-weight:700;transition:.2s;
+}
+.btn-line:hover{background:var(--ink);color:var(--paper)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-top:1.6rem;border-top:1px solid var(--line);padding-top:1.1rem}
+.stats b{display:block;font-size:clamp(1.25rem,2.4vw,1.6rem);color:var(--leaf);letter-spacing:.02em}
+.stats span{font-size:.74rem;color:rgba(15,46,42,.6);letter-spacing:.04em}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:26px;overflow:hidden;box-shadow:var(--shadow);
+  aspect-ratio:5/5.4;background:#dfe9e5;
+}
+.hero-visual .frame svg{width:100%;height:100%}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;
+  background:var(--amber);color:var(--ink);
+  border-radius:14px;padding:.65rem .95rem;
+  font-size:.78rem;font-weight:800;letter-spacing:.04em;
+  box-shadow:0 10px 22px rgba(15,46,42,.18);
+  max-width:190px;line-height:1.5;
+}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual .frame{aspect-ratio:16/11}
+  .hero-badge{left:10px}
+  .stats{grid-template-columns:repeat(3,1fr)}
+}
+
+/* ===== 通用区块 ===== */
+section{padding:clamp(2.1rem,4.4vw,3.4rem) 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem;flex-wrap:wrap}
+.sec-head p{font-size:.9rem;color:rgba(15,46,42,.62);max-width:44em;margin-top:.4rem}
+@media(max-width:760px){.sec-head{display:block}}
+
+/* ===== 焦点 + 视频列表 ===== */
+.focus-list{display:grid;grid-template-columns:1.18fr 1fr;gap:clamp(1.2rem,2.6vw,2.2rem);align-items:start}
+.focus-card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow);
+}
+.focus-card .cover{aspect-ratio:16/10;background:#dbe6e2;position:relative}
+.focus-card .cover svg{width:100%;height:100%}
+.play-pill{
+  position:absolute;left:14px;bottom:14px;
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:rgba(15,46,42,.86);color:#fff;
+  border-radius:999px;padding:.3rem .8rem;font-size:.76rem;font-weight:600;
+}
+.focus-card .body{padding:1.1rem 1.2rem 1.3rem}
+.tagrow{display:flex;flex-wrap:wrap;gap:.4rem;margin:.55rem 0 .7rem}
+.tag{
+  font-size:.7rem;letter-spacing:.05em;color:var(--leaf);
+  background:var(--paper-2);border-radius:6px;padding:.14rem .5rem;font-weight:700;
+}
+.tag.clay{background:rgba(181,118,63,.14);color:var(--clay)}
+.meta-row{display:flex;flex-wrap:wrap;gap:.9rem;font-size:.76rem;color:rgba(15,46,42,.6);margin-top:.7rem}
+.meta-row b{color:var(--ink-2);font-weight:700}
+
+.video-list{display:flex;flex-direction:column;gap:.55rem}
+.v-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.85rem 1rem;transition:.22s;
+}
+.v-item:hover{transform:translateX(4px);border-color:var(--leaf);box-shadow:0 8px 18px rgba(15,46,42,.09)}
+.v-item .vt{display:flex;gap:.7rem;align-items:baseline}
+.v-item .num{font-size:.72rem;color:var(--clay);font-weight:800;flex:none;letter-spacing:.05em}
+.v-item h3{font-size:.98rem}
+.v-item p{font-size:.82rem;color:rgba(15,46,42,.66);margin-top:.3rem}
+.v-item .foot{display:flex;flex-wrap:wrap;align-items:center;gap:.7rem;margin-top:.55rem;font-size:.74rem;color:rgba(15,46,42,.55)}
+.act{display:inline-flex;align-items:center;gap:.28rem;border:1px solid var(--line);border-radius:999px;padding:.16rem .55rem;font-size:.72rem;color:var(--ink-2);transition:.18s;background:#fdfcf8}
+.act:hover{border-color:var(--leaf);color:var(--leaf)}
+.act.on{background:rgba(47,107,94,.1);border-color:var(--leaf);color:var(--leaf);font-weight:700}
+@media(max-width:860px){.focus-list{grid-template-columns:1fr}}
+
+/* ===== 专题 ===== */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.1rem}
+@media(max-width:900px){.topic-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.topic-grid{grid-template-columns:1fr}}
+.topic{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.15rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.6rem;
+  position:relative;overflow:hidden;
+}
+.topic::before{content:"";position:absolute;top:0;left:0;width:100%;height:4px;background:var(--leaf)}
+.topic:nth-child(2)::before{background:var(--clay)}
+.topic:nth-child(3)::before{background:var(--amber)}
+.topic .status{font-size:.7rem;font-weight:800;letter-spacing:.08em;color:var(--leaf)}
+.topic ol{list-style:none;display:flex;flex-direction:column;gap:.4rem;margin-top:.2rem}
+.topic ol li{font-size:.83rem;padding-left:1rem;position:relative;color:rgba(15,46,42,.78)}
+.topic ol li::before{content:"›";position:absolute;left:0;color:var(--clay);font-weight:800}
+
+/* ===== 关键词解析 ===== */
+.analysis{background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.analysis .grid{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+@media(max-width:860px){.analysis .grid{grid-template-columns:1fr}}
+.analysis h2{margin-bottom:1rem}
+.analysis h3{margin:1.2rem 0 .5rem;color:var(--ink-2);font-size:1.05rem;border-left:4px solid var(--clay);padding-left:.6rem}
+.analysis p{font-size:.92rem;color:rgba(15,46,42,.8);margin-bottom:.55rem}
+.ana-aside{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.1rem;box-shadow:var(--shadow)}
+.ana-aside .kv{display:flex;justify-content:space-between;gap:1rem;font-size:.84rem;padding:.5rem 0;border-bottom:1px dashed var(--line)}
+.ana-aside .kv:last-child{border-bottom:none}
+.ana-aside .kv b{color:var(--leaf)}
+.ana-pic{margin-top:.9rem;border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:#e2ebe7}
+.ana-pic svg{width:100%;height:100%}
+
+/* ===== 创作者 双列简介 ===== */
+.authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
+@media(max-width:760px){.authors{grid-template-columns:1fr}}
+.author{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;display:flex;gap:.9rem;transition:.22s;
+}
+.author:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.avatar{
+  width:56px;height:56px;border-radius:50%;flex:none;overflow:hidden;
+  display:flex;align-items:center;justify-content:center;
+  font-weight:800;font-size:1.15rem;color:#fff;letter-spacing:.02em;
+}
+.author .info{min-width:0}
+.author h3{font-size:1rem;display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+.author .role{font-size:.7rem;font-weight:700;color:var(--clay);background:rgba(181,118,63,.12);border-radius:5px;padding:.1rem .42rem}
+.author .nums{font-size:.75rem;color:rgba(15,46,42,.58);margin:.3rem 0 .45rem;display:flex;gap:.9rem;flex-wrap:wrap}
+.author p{font-size:.83rem;color:rgba(15,46,42,.7)}
+.author .more{margin-top:.55rem;font-size:.76rem;font-weight:700;color:var(--leaf);border-bottom:1px dashed rgba(47,107,94,.5);padding-bottom:1px}
+
+/* ===== 评论 双列短评 ===== */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+@media(max-width:760px){.comments{grid-template-columns:1fr}}
+.cmt{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.1rem;position:relative;
+}
+.cmt .who{display:flex;align-items:center;gap:.55rem;margin-bottom:.45rem}
+.cmt .who .dot{width:30px;height:30px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;color:#fff;font-size:.78rem;font-weight:800}
+.cmt .who b{font-size:.86rem}
+.cmt .who time{font-size:.7rem;color:rgba(15,46,42,.45);margin-left:auto}
+.cmt p{font-size:.855rem;color:rgba(15,46,42,.8)}
+.cmt .stars{font-size:.76rem;color:var(--amber);letter-spacing:.1em;margin-top:.4rem}
+.quote-cmt{grid-column:span 2;background:var(--ink);color:#e9f2ef;border:none}
+.quote-cmt p{color:#dcebe7;font-size:.95rem}
+.quote-cmt .who b{color:#fff}
+@media(max-width:760px){.quote-cmt{grid-column:span 1}}
+
+/* ===== 图文索引 ===== */
+.index-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem}
+@media(max-width:860px){.index-list{grid-template-columns:1fr}}
+.idx{
+  display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.85rem;align-items:flex-start;
+}
+.idx .thumb{width:104px;flex:none;aspect-ratio:4/3;border-radius:10px;overflow:hidden;background:#dbe6e2}
+.idx .thumb svg{width:100%;height:100%}
+.idx h3{font-size:.93rem;line-height:1.5}
+.idx p{font-size:.79rem;color:rgba(15,46,42,.62);margin-top:.25rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.idx .mini{font-size:.7rem;color:var(--leaf);font-weight:700;margin-top:.35rem;letter-spacing:.04em}
+
+/* ===== 动态 + FAQ ===== */
+.two-col{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:start}
+@media(max-width:860px){.two-col{grid-template-columns:1fr}}
+.timeline{list-style:none;position:relative;padding-left:1.3rem}
+.timeline::before{content:"";position:absolute;left:.32rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding-bottom:1rem}
+.timeline li::before{content:"";position:absolute;left:-1.16rem;top:.45rem;width:9px;height:9px;border-radius:50%;background:var(--clay);box-shadow:0 0 0 3px var(--paper)}
+.timeline time{font-size:.72rem;color:var(--clay);font-weight:800;letter-spacing:.06em}
+.timeline b{display:block;font-size:.9rem;margin:.12rem 0 .15rem}
+.timeline p{font-size:.8rem;color:rgba(15,46,42,.62)}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.75rem 1rem;margin-bottom:.6rem;
+}
+details summary{
+  cursor:pointer;font-weight:700;font-size:.9rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:var(--clay);font-weight:800;font-size:1.05rem;transition:.2s}
+details[open] summary::after{content:"−"}
+details p{margin-top:.55rem;font-size:.84rem;color:rgba(15,46,42,.72)}
+
+/* ===== CTA / 合作 ===== */
+.cta-band{
+  background:var(--ink);color:#eaf3f0;border-radius:24px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;
+  grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:center;
+}
+@media(max-width:800px){.cta-band{grid-template-columns:1fr}}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(234,243,240,.78);font-size:.9rem;margin-top:.6rem}
+.cta-band .btns{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end}
+@media(max-width:800px){.cta-band .btns{justify-content:flex-start}}
+.btn-amber{background:var(--amber);color:var(--ink);border-radius:999px;padding:.62rem 1.3rem;font-weight:800;font-size:.88rem;transition:.2s}
+.btn-amber:hover{transform:translateY(-2px)}
+.btn-oline{border:1.5px solid rgba(234,243,240,.5);border-radius:999px;padding:.58rem 1.2rem;font-weight:700;font-size:.88rem;color:#eaf3f0;transition:.2s}
+.btn-oline:hover{background:rgba(234,243,240,.12)}
+.partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin-top:1.3rem}
+@media(max-width:700px){.partners{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.9rem .8rem;text-align:center;font-size:.82rem;font-weight:700;color:var(--ink-2);
+  display:flex;align-items:center;justify-content:center;gap:.4rem;
+}
+.partner span{width:8px;height:8px;border-radius:50%;background:var(--clay);flex:none}
+
+/* ===== footer ===== */
+footer.site{
+  background:#0b241f;color:#c9dcd6;margin-top:clamp(2rem,4vw,3rem);
+  padding:clamp(2rem,4vw,3rem) 0 1.4rem;font-size:.84rem;
+}
+footer.site h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.6rem}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer.site p{color:rgba(201,220,214,.72);font-size:.82rem}
+footer.site ul{list-style:none;display:flex;flex-direction:column;gap:.35rem}
+footer.site ul a{color:rgba(201,220,214,.78);font-size:.82rem}
+footer.site ul a:hover{color:var(--amber)}
+.foot-bottom{
+  border-top:1px solid rgba(201,220,214,.16);margin-top:1.6rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.7rem;justify-content:space-between;
+  font-size:.76rem;color:rgba(201,220,214,.55);
+}
+.foot-brand{display:flex;align-items:center;gap:.6rem;margin-bottom:.6rem}
+.foot-brand .mk{width:34px;height:34px;border-radius:9px;overflow:hidden;flex:none}
+.foot-brand b{color:#fff;letter-spacing:.05em}
+
+/* toast / modal / top */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,24px);
+  background:var(--ink);color:#eaf3f0;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.84rem;opacity:0;pointer-events:none;transition:.28s;z-index:300;
+  box-shadow:0 12px 26px rgba(0,0,0,.25);max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,36,31,.62);z-index:260;
+  display:none;align-items:center;justify-content:center;padding:5vw;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:var(--paper);border-radius:20px;max-width:520px;width:100%;
+  padding:1.5rem 1.4rem;box-shadow:0 30px 70px rgba(0,0,0,.3);
+  max-height:82vh;overflow:auto;position:relative;
+}
+.modal h3{margin-bottom:.7rem;font-size:1.12rem}
+.modal .x{position:absolute;right:.9rem;top:.7rem;font-size:1.4rem;line-height:1;color:rgba(15,46,42,.5)}
+.modal p,.modal li{font-size:.87rem;color:rgba(15,46,42,.78)}
+.modal ul{margin:.4rem 0 .8rem 1.1rem;font-size:.87rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .7rem;
+  font-family:inherit;font-size:.87rem;margin-bottom:.6rem;background:#fff;outline:none;
+}
+.modal textarea{min-height:92px;resize:vertical}
+.modal .send{background:var(--leaf);color:#fff;border-radius:999px;padding:.55rem 1.2rem;font-weight:700;font-size:.86rem}
+#toTop{
+  position:fixed;right:20px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--ink);color:#fff;font-size:1.1rem;z-index:200;
+  display:none;align-items:center;justify-content:center;
+  box-shadow:0 10px 22px rgba(15,46,42,.3);
+}
+#toTop.show{display:flex}
+.hidden-by-search{display:none !important}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- S1 公告条 + 页头（吸顶） -->
+<div class="sticky-top">
+  <div class="notice">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <p>新片上架：《浴室偶遇农民工大叔》系列第三集「热气里的两代打工人」高清正版已更新，同步开放社区投稿通道。</p>
+      <button type="button" data-scroll="#videos">查看新片 →</button>
+    </div>
+  </div>
+  <header class="site">
+    <div class="wrap headbar">
+      <a class="brand" href="#top" aria-label="浴见影像官方网站首页">
+        <span class="mark">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="浴见影像品牌标识">
+            <rect width="64" height="64" rx="14" fill="#0f2e2a"/>
+            <circle cx="25" cy="25" r="9" fill="#e0a233"/>
+            <path d="M10 53c4-13 13-19 23-19s19 6 23 19z" fill="#e8f1ee"/>
+            <path d="M44 16h8v8h-8z" fill="#b5763f" opacity=".85"/>
+          </svg>
+        </span>
+        <span>
+          <b>浴见影像</b>
+          <span>BATH&nbsp;VIEW&nbsp;STUDIO</span>
+        </span>
+      </a>
+      <nav class="main" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#videos">精品内容</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#analysis">关键词解析</a></li>
+          <li><a href="#authors">创作者</a></li>
+          <li><a href="#voices">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </nav>
+      <div class="head-tools">
+        <div class="search">
+          <input id="searchInput" type="search" placeholder="搜索浴室、打工、城市…" aria-label="站内搜索">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="btn-ghost" type="button" data-modal="submitModal">投稿</button>
+        <button class="burger" id="burger" type="button" aria-label="展开导航" aria-expanded="false">
+          <i></i><i></i><i></i>
+        </button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- S2 品牌首屏 5:5 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div id="searchHint" role="status"></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">官方网站 · 原创纪实视频品牌</span>
+          <h1 id="heroTitle">浴室偶遇农民工大叔：一档记录城市公共浴室里的真实<em>打工者</em>影像栏目</h1>
+          <p class="lead">浴见影像是一家专注于城市公共空间与基层人物的原创视频企业，用高清镜头与专业叙事，记录浴室偶遇农民工大叔这样的日常片段，让被忽略的生活被看见。</p>
+          <p class="intro">作为深耕纪实影像垂直领域的品牌官方网站，我们坚持正版、原创、品质优先，为创作者搭建值得信赖的内容生态，也为观众提供持续运营的社区陪伴。</p>
+          <div class="hero-cta">
+            <button class="btn-primary" type="button" data-scroll="#videos">观看精品内容</button>
+            <button class="btn-line" type="button" data-modal="submitModal">我要投稿</button>
+            <button class="btn-line" type="button" data-modal="storyModal">品牌故事</button>
+          </div>
+          <div class="stats">
+            <div><b data-count="1286">1286</b><span>原创视频作品</span></div>
+            <div><b data-count="87">87</b><span>签约创作者（万粉丝级）</span></div>
+            <div><b data-count="4.9">4.9</b><span>社区口碑综合评分</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="frame">
+            <svg viewBox="0 0 500 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="公共浴室雾气中两位打工者并肩冲洗的纪实插画主视觉">
+              <defs>
+                <linearGradient id="heroBg" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#274f47"/>
+                  <stop offset="1" stop-color="#0f2e2a"/>
+                </linearGradient>
+                <linearGradient id="steam" x1="0" y1="1" x2="0" y2="0">
+                  <stop offset="0" stop-color="#e8f1ee" stop-opacity=".55"/>
+                  <stop offset="1" stop-color="#e8f1ee" stop-opacity="0"/>
+                </linearGradient>
+                <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#3a6b61"/>
+                  <stop offset="1" stop-color="#1d443d"/>
+                </linearGradient>
+              </defs>
+              <rect width="500" height="540" fill="url(#heroBg)"/>
+              <g opacity=".55">
+                <rect x="0" y="0" width="500" height="360" fill="url(#tile)"/>
+                <g stroke="#0f2e2a" stroke-width="2" opacity=".35">
+                  <line x1="0" y1="90" x2="500" y2="90"/><line x1="0" y1="180" x2="500" y2="180"/><line x1="0" y1="270" x2="500" y2="270"/>
+                  <line x1="100" y1="0" x2="100" y2="360"/><line x1="200" y1="0" x2="200" y2="360"/><line x1="300" y1="0" x2="300" y2="360"/><line x1="400" y1="0" x2="400" y2="360"/>
+                </g>
+              </g>
+              <rect x="60" y="60" width="16" height="120" rx="8" fill="#e0a233"/>
+              <path d="M68 168c26 6 26 26 6 32" stroke="#e0a233" stroke-width="4" fill="none"/>
+              <circle cx="120" cy="200" r="16" fill="#7fa89e" opacity=".7"/>
+              <path d="M96 300c0-30 22-52 52-52s52 22 52 52v22H96z" fill="#dcebe7" opacity=".92"/>
+              <circle cx="148" cy="226" r="26" fill="#c7dbd5"/>
+              <path d="M250 340c0-44 30-74 74-74s74 30 74 74v60h-148z" fill="#f0d7b4"/>
+              <circle cx="324" cy="240" r="34" fill="#e7c79c"/>
+              <path d="M296 224c10-18 46-18 56 0" stroke="#b5763f" stroke-width="7" fill="none" stroke-linecap="round"/>
+              <path d="M300 336h48v48h-48z" fill="#b5763f" opacity=".7"/>
+              <g opacity=".7">
+                <rect x="0" y="0" width="500" height="540" fill="url(#steam)"/>
+                <path d="M110 120c-16-24 12-46 0-70M330 100c-14-22 10-40 0-64M220 180c-12-18 8-34 0-56" stroke="#e8f1ee" stroke-width="3" fill="none" opacity=".45" stroke-linecap="round"/>
+              </g>
+              <rect x="0" y="470" width="500" height="70" fill="#0b241f" opacity=".75"/>
+              <text x="26" y="512" fill="#e0a233" font-family="sans-serif" font-size="20" font-weight="700">EP.03 热气里的两代打工人</text>
+            </svg>
+          </div>
+          <div class="hero-badge">本季主打 · 公共浴室口述影像计划</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点 + 视频列表 -->
+  <section id="videos" aria-labelledby="videosTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">精品内容 · 焦点推荐</span>
+          <h2 id="videosTitle">浴室偶遇农民工大叔 系列与本周精选</h2>
+          <p>每个条目均来自浴见影像原创正版拍摄，附作者、标签与数据；四组以上内容采用文字列表，避免图片堆叠，方便你在社区里快速找到值得反复看的那一条。</p>
+        </div>
+      </div>
+
+      <div class="focus-list">
+        <article class="focus-card" data-search="浴室 偶遇 农民工 大叔 公共浴室 口述">
+          <div class="cover">
+            <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="焦点视频封面：雾气弥漫的公共浴室里农民工大叔搓洗毛巾">
+              <defs>
+                <linearGradient id="fcBg" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#356a5f"/>
+                  <stop offset="1" stop-color="#12332c"/>
+                </linearGradient>
+              </defs>
+              <rect width="640" height="400" fill="url(#fcBg)"/>
+              <g opacity=".5">
+                <rect x="0" y="0" width="640" height="250" fill="#4a7d70"/>
+                <g stroke="#0f2e2a" stroke-width="2" opacity=".4">
+                  <line x1="0" y1="70" x2="640" y2="70"/><line x1="0" y1="140" x2="640" y2="140"/><line x1="0" y1="210" x2="640" y2="210"/>
+                  <line x1="90" y1="0" x2="90" y2="250"/><line x1="200" y1="0" x2="200" y2="250"/><line x1="310" y1="0" x2="310" y2="250"/><line x1="420" y1="0" x2="420" y2="250"/><line x1="530" y1="0" x2="530" y2="250"/>
+                </g>
+              </g>
+              <g>
+                <circle cx="180" cy="180" r="38" fill="#e7c79c"/>
+                <path d="M132 300c0-34 22-58 48-58s48 24 48 58v40h-96z" fill="#f0d7b4"/>
+                <path d="M150 158c14-20 46-20 60 0" stroke="#b5763f" stroke-width="8" fill="none" stroke-linecap="round"/>
+                <rect x="206" y="252" width="58" height="16" rx="8" fill="#dcebe7" opacity=".9"/>
+              </g>
+              <g opacity=".65">
+                <path d="M380 110c-18-26 14-50 0-76M480 140c-16-24 12-44 0-70" stroke="#e8f1ee" stroke-width="4" fill="none" stroke-linecap="round"/>
+              </g>
+              <circle cx="500" cy="210" r="46" fill="#2b554c" opacity=".8"/>
+              <text x="478" y="222" fill="#e0a233" font-family="sans-serif" font-size="26" font-weight="800">EP.01</text>
+              <rect x="0" y="352" width="640" height="48" fill="#0b241f" opacity=".82"/>
+              <text x="24" y="384" fill="#e8f1ee" font-family="sans-serif" font-size="19" font-weight="700">公共浴室口述影像 · 正片 18:42</text>
+            </svg>
+            <span class="play-pill">▶ 正片 18:42</span>
+          </div>
+          <div class="body">
+            <span class="tag clay">焦点专题</span>
+            <h3>浴室偶遇农民工大叔：他把工地上的 12 年说给我听</h3>
+            <p>一次普通的洗澡，变成一场两小时的口述记录。大叔讲工棚、讲工期、讲远在县城的女儿，也讲他为什么每周一定要来这个公共浴室——那是他在城市里唯一能「慢下来」的地方。</p>
+            <div class="tagrow">
+              <span class="tag">人物访谈</span><span class="tag">城市探索</span><span class="tag">真实记录</span>
+            </div>
+            <div class="meta-row">
+              <span>作者 <b>老周在路上</b></span>
+              <span>播放 <b>86.4万</b></span>
+              <span>点赞 <b>4.2万</b></span>
+              <span>收藏 <b>1.9万</b></span>
+            </div>
+            <div class="meta-row">
+              <button class="act" type="button" data-like>♡ 点赞</button>
+              <button class="act" type="button" data-fav>☆ 收藏</button>
+              <button class="act" type="button" data-share="浴室偶遇农民工大叔：他把工地上的 12 年说给我听">分享</button>
+              <button class="act" type="button" data-modal="commentModal">查看评论</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="video-list">
+          <article class="v-item" data-search="公共浴室 洗澡 时段 城市 观察">
+            <div class="vt"><span class="num">01</span><h3>公共浴室的一天：从清晨 5 点到夜里 11 点</h3></div>
+            <p>跟拍同一间浴室 18 小时，记录早班工、午休清洁工与夜班司机交错的洗澡时段。</p>
+            <div class="foot">
+              <span>城市探索 · 阿禾</span><span>播放 43.1万</span><span>点赞 2.1万</span>
+              <button class="act" type="button" data-like>♡ 点赞</button>
+              <button class="act" type="button" data-share="公共浴室的一天：从清晨 5 点到夜里 11 点">分享</button>
+            </div>
+          </article>
+          <article class="v-item" data-search="搓背 师傅 手艺 手艺 打工者">
+            <div class="vt"><span class="num">02</span><h3>搓背师傅老陈：一双手，28 年，10 万人次</h3></div>
+            <p>浴室里最懂人的职业。老陈的手艺、他的老客和他对「体面」的理解。</p>
+            <div class="foot">
+              <span>人物访谈 · 江苹</span><span>播放 31.7万</span><span>点赞 1.6万</span>
+              <button class="act" type="button" data-fav>☆ 收藏</button>
+              <button class="act" type="button" data-share="搓背师傅老陈：一双手，28 年，10 万人次">分享</button>
+            </div>
+          </article>
+          <article class="v-item" data-search="工棚 生活 打工者 住宿">
+            <div class="vt"><span class="num">03</span><h3>从工棚到浴室：打工者的两小时生活半径</h3></div>
+            <p>用一张手绘地图讲清楚工地、便利店、公共浴室之间的日常动线。</p>
+            <div class="foot">
+              <span>城市探索 · 老周在路上</span><span>播放 27.5万</span><span>点赞 1.3万</span>
+              <button class="act" type="button" data-like>♡ 点赞</button>
+              <button class="act" type="button" data-share="从工棚到浴室：打工者的两小时生活半径">分享</button>
+            </div>
+          </article>
+          <article class="v-item" data-search="父亲 女儿 通话 打工者 家庭">
+            <div class="vt"><span class="num">04</span><h3>洗完澡给女儿打电话的那 8 分钟</h3></div>
+            <p>镜头停在大叔手机屏幕上，我们只记录了他说话的语气和来回踱的步。</p>
+            <div class="foot">
+              <span>情感故事 · 小满记录</span><span>播放 52.3万</span><span>点赞 3.4万</span>
+              <button class="act" type="button" data-fav>☆ 收藏</button>
+              <button class="act" type="button" data-share="洗完澡给女儿打电话的那 8 分钟">分享</button>
+            </div>
+          </article>
+          <article class="v-item" data-search="浴室 摄影 机器 拍摄 幕后">
+            <div class="vt"><span class="num">05</span><h3>拍摄幕后：如何在雾气里保住一台机器</h3></div>
+            <p>防雾、收音、隐私边界——这期把创作者最关心的拍摄技巧一次讲透。</p>
+            <div class="foot">
+              <span>教程干货 · 阿禾</span><span>播放 12.8万</span><span>点赞 7800</span>
+              <button class="act" type="button" data-like>♡ 点赞</button>
+              <button class="act" type="button" data-share="拍摄幕后：如何在雾气里保住一台机器">分享</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 -->
+  <section id="topics" aria-labelledby="topicsTitle" style="background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">专题企划 · 持续更新</span>
+          <h2 id="topicsTitle">三组专题，把公共浴室拍成一座城市的切片</h2>
+          <p>浴室偶遇农民工大叔不是一个孤立的爆款，而是我们长期运营的公共空间纪实企划的一部分。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <span class="status">更新中 · 已上线 9 集</span>
+          <h3>公共浴室口述影像计划</h3>
+          <p class="muted" style="font-size:.85rem">以浴室为采访场，记录不同年龄、职业的打工者。全部签署出镜授权，隐私优先。</p>
+          <ol>
+            <li>EP.01 浴室偶遇农民工大叔：12 年工地记忆</li>
+            <li>EP.02 搓背师傅老陈的手艺与老客</li>
+            <li>EP.03 热气里的两代打工人</li>
+          </ol>
+        </article>
+        <article class="topic">
+          <span class="status">征集中 · 已收 340 份投稿</span>
+          <h3>我城市里的第三个家</h3>
+          <p class="muted" style="font-size:.85rem">面向所有创作者征集「城市里让你放松的小空间」，浴室、球馆、旧书店都算。</p>
+          <ol>
+            <li>24 小时自助洗衣房里的夜归人</li>
+            <li>街角理发店：10 元一次的尊严</li>
+            <li>社区浴室里的棋局与闲话</li>
+          </ol>
+        </article>
+        <article class="topic">
+          <span class="status">已完成 · 口碑 4.9 分</span>
+          <h3>打工者的两小时</h3>
+          <p class="muted" style="font-size:.85rem">以时间刻度切入，记录下班后两小时内发生的所有细小选择，共 6 集。</p>
+          <ol>
+            <li>第一小时：排队、搓澡、泡茶</li>
+            <li>第二小时：打电话、算账、买馒头</li>
+            <li>彩蛋：他们推荐给我们的 12 家小店</li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 关键词解析（800字以上） -->
+  <section id="analysis" class="analysis" aria-labelledby="analysisTitle">
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <span class="eyebrow">关键词解析 · 深度解析</span>
+          <h2 id="analysisTitle">为什么「浴室偶遇农民工大叔」值得被认真拍摄</h2>
+          <p>在浴见影像的选题库里，这个长尾词最初只是一条社区留言：“有没有人拍过公共浴室里遇到的那些大叔？”它背后其实藏着三重叙事：城市空间、劳动者尊严与影像伦理。作为深耕纪实垂直领域的视频品牌，我们把它做成了一档可持续运营的原创内容，而不是一次性话题。</p>
+
+          <h3>一、空间：浴室是城市里少见的“平视现场”</h3>
+          <p>浴室的特殊性在于，它抹平了很多外在标识。没有工牌、没有外卖箱、没有西装和反光背心，所有人只带着一条毛巾和一张澡票。拍摄时我们注意到，农民工大叔会自然地把拖鞋摆在他人拖鞋的同一侧，会帮旁边的老人递肥皂，会在水温不稳时提醒一句。这些动作看似微小，却是真实的城市礼仪。镜头只要不居高临下，就能拍出这种平视感。也正因如此，我们把机位高度统一设在胸口以下，避免俯拍与仰拍造成的权力暗示。</p>
+          <p>为了让空间信息更完整，团队在同一间浴室跟拍了 18 个小时，分别记录清晨五点、午间、傍晚与深夜四个时段。清晨多是早班工人，午间是清洁工与附近店员，傍晚是工地收工后的高峰，深夜则是夜班司机和代驾。时间一变，浴室的气味、声音和交谈内容都变了，这是任何摆拍都无法复制的质感。</p>
+
+          <h3>二、人物：大叔不是符号，他有一整套生活逻辑</h3>
+          <p>很多账号拍打工人，习惯用一句“太不容易了”概括全部。我们更愿意拍他如何安排一天：几点上工、午饭在哪吃、洗完澡去哪个小店买两块钱的馒头、给女儿转账时选哪个整数字。口述中他会精确到“这个浴室周三换水，所以周三来”，也会提醒我们“别拍到我工友，他老婆不知道他换工地了”。这些细节说明，他对自己的生活有清晰的掌控感，而不是被动的苦情角色。所谓“农民工大叔”只是一个便于检索的关键词，真正的内容是他作为一个具体的人如何生活。</p>
+          <p>在成片结构上，我们把 12 年拆成 3 段：第一次进城、第一次受伤、第一次被女儿写进作文。三段之间我们用环境声过渡，而不是配煽情音乐。观众反馈说，恰恰是这种克制让内容更值得信赖，也更愿意在评论区留下自己的父辈故事。</p>
+
+          <h3>三、伦理：真实比流量重要，这是品牌的底线</h3>
+          <p>拍浴室题材，最大的风险是隐私。我们的做法是先沟通、后拍摄、再回看：进场前与浴室老板说明用途，拍摄对象逐一口头同意并签署简易授权，成片剪辑完成后请当事人先看一遍，任何不愿保留的镜头立即删除。片中出现的工友面部做柔化处理，工地名称与具体位置不出现。这套流程成本很高，但它是值得信赖的基础。我们也在社区发布了《公共空间拍摄指引》，供所有投稿创作者下载参考。</p>
+          <p>内容上线后，评论区出现大量“这说的就是我爸”“我也在这样的浴室洗过”的留言，说明真实的细节自带穿透力。品牌也因此收到多家城市文化机构的合作邀约，希望把这一系列做成本地公共空间的影像档案。这正是我们理解的品牌影响力：不靠夸张标题，而靠长期、专业、有边界的记录，一点点积累口碑。</p>
+        </div>
+        <aside class="ana-aside" aria-label="关键词与内容数据摘要">
+          <div class="kv"><span>核心关键词</span><b>浴室偶遇农民工大叔</b></div>
+          <div class="kv"><span>内容形态</span><b>口述纪实 / 系列短片</b></div>
+          <div class="kv"><span>已上线集数</span><b>9 集</b></div>
+          <div class="kv"><span>单集平均时长</span><b>16 分 40 秒</b></div>
+          <div class="kv"><span>授权方式</span><b>逐人书面授权</b></div>
+          <div class="kv"><span>画面规格</span><b>4K 高清 · 正版原创</b></div>
+          <div class="ana-pic">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="浴室蒸汽与澡票组成的图解插画，示意拍摄流程">
+              <rect width="400" height="300" fill="#e8f1ee"/>
+              <rect x="0" y="0" width="400" height="180" fill="#d3e3de"/>
+              <g stroke="#b5763f" stroke-width="3" opacity=".55">
+                <line x1="0" y1="60" x2="400" y2="60"/><line x1="0" y1="120" x2="400" y2="120"/>
+                <line x1="100" y1="0" x2="100" y2="180"/><line x1="200" y1="0" x2="200" y2="180"/><line x1="300" y1="0" x2="300" y2="180"/>
+              </g>
+              <circle cx="120" cy="118" r="30" fill="#2f6b5e" opacity=".85"/>
+              <circle cx="206" cy="104" r="22" fill="#b5763f" opacity=".85"/>
+              <circle cx="282" cy="128" r="26" fill="#e0a233" opacity=".9"/>
+              <rect x="60" y="196" width="280" height="66" rx="10" fill="#fffdf7" stroke="#b5763f" stroke-width="2"/>
+              <text x="80" y="224" fill="#0f2e2a" font-family="sans-serif" font-size="15" font-weight="700">公共浴室澡票</text>
+              <text x="80" y="246" fill="#2f6b5e" font-family="sans-serif" font-size="12">NO.2026-1201 · 单次 12 元</text>
+            </svg>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者矩阵（双列简介） -->
+  <section id="authors" aria-labelledby="authorsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">创作者矩阵 · 社区</span>
+          <h2 id="authorsTitle">拍浴室偶遇农民工大叔的人，都是谁</h2>
+          <p>我们与 4 位核心创作者长期合作，覆盖访谈、城市观察、情感记录与拍摄教学，欢迎更多作者加入投稿。</p>
+        </div>
+      </div>
+      <div class="authors">
+        <article class="author">
+          <span class="avatar" style="background:#2f6b5e">周</span>
+          <div class="info">
+            <h3>老周在路上 <span class="role">主创</span></h3>
+            <div class="nums"><span>擅长：人物访谈</span><span>作品 126</span><span>粉丝 47.2万</span></div>
+            <p>前报社摄影记者，转做纪实视频第 6 年。擅长在陌生环境里让人放下戒备，习惯用一支定焦镜头拍完整场对话。浴室系列的发起人，也是《公共空间拍摄指引》的主要撰写者，认为耐心比设备更重要。</p>
+            <button class="more" type="button" data-author="老周在路上：前摄影记者，专注基层人物口述影像，累计完成 300 余位普通人的口述记录，代表作《浴室偶遇农民工大叔》系列。">查看作者档案 →</button>
+          </div>
+        </article>
+        <article class="author">
+          <span class="avatar" style="background:#b5763f">禾</span>
+          <div class="info">
+            <h3>阿禾 <span class="role">城市观察</span></h3>
+            <div class="nums"><span>擅长：城市探索</span><span>作品 98</span><span>粉丝 31.5万</span></div>
+            <p>城市规划专业出身，喜欢用一个具体地点讲一座城。她拍的浴室系列从时间、动线、气味三个维度展开，镜头语言干净，擅长用地图和手绘辅助叙事，让观众看完能自己走进那条街。</p>
+            <button class="more" type="button" data-author="阿禾：城市规划背景，专注城市空间与普通人生活的交叉记录，擅长手绘地图与时间剖面式叙事，作品累计播放超 2000 万。">查看作者档案 →</button>
+          </div>
+        </article>
+        <article class="author">
+          <span class="avatar" style="background:#7c5fa8">满</span>
+          <div class="info">
+            <h3>小满记录 <span class="role">情感纪实</span></h3>
+            <div class="nums"><span>擅长：情感故事</span><span>作品 74</span><span>粉丝 28.9万</span></div>
+            <p>擅长把宏大议题落回家庭细节：一通电话、一次转账、一顿没吃完的饭。她的剪辑克制，少用配乐，把留白留给观众。她认为温暖不是滤镜，而是把人当人拍。</p>
+            <button class="more" type="button" data-author="小满记录：情感纪实创作者，专注家庭关系与代际沟通题材，坚持少配乐、多环境声的剪辑风格，多个作品进入社区年度口碑榜。">查看作者档案 →</button>
+          </div>
+        </article>
+        <article class="author">
+          <span class="avatar" style="background:#3d6f9c">苹</span>
+          <div class="info">
+            <h3>江苹 <span class="role">手艺与职业</span></h3>
+            <div class="nums"><span>擅长：实用技巧</span><span>作品 113</span><span>粉丝 22.4万</span></div>
+            <p>做过 8 年职业培训讲师，镜头对准各类手艺人与一线劳动者。她拍的搓背师傅、修鞋匠、配钥匙摊主，都带着清晰的工作流程讲解，既有人情也有干货，深受年轻观众收藏。</p>
+            <button class="more" type="button" data-author="江苹：职业培训背景，专注手艺人与一线职业记录，擅长把工作流程讲清楚，视频常被观众当作了解行业的入门资料收藏。">查看作者档案 →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 图文索引 -->
+  <section id="index" aria-labelledby="indexTitle" style="background:var(--paper-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">图文索引 · 精品内容</span>
+          <h2 id="indexTitle">四篇配图短文，补齐正片之外的细节</h2>
+          <p>正片之外的补充阅读，适合在通勤路上快速了解浴室偶遇农民工大叔背后的故事与拍摄方法。</p>
+        </div>
+      </div>
+      <div class="index-list">
+        <article class="idx" data-search="拍摄 笔记 浴室 机器 防雾">
+          <div class="thumb">
+            <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="防雾拍摄笔记配图：镜头与蒸汽示意图">
+              <rect width="200" height="150" fill="#d5e4df"/>
+              <rect x="24" y="74" width="86" height="46" rx="8" fill="#2f6b5e"/>
+              <circle cx="67" cy="97" r="16" fill="#0f2e2a"/>
+              <circle cx="67" cy="97" r="7" fill="#e0a233"/>
+              <path d="M140 40c-14-18 10-32 0-50" stroke="#fff" stroke-width="3" fill="none" opacity=".8"/>
+              <path d="M164 60c-12-16 9-28 0-44" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/>
+              <rect x="120" y="82" width="60" height="40" rx="6" fill="#b5763f" opacity=".85"/>
+              <text x="130" y="107" fill="#fffdf7" font-family="sans-serif" font-size="11">防雾袋</text>
+            </svg>
+          </div>
+          <div>
+            <h3>拍摄笔记：热气环境下如何保护设备</h3>
+            <p>三条实测方案：防雾袋、外接散热与备用机身轮换，附成本与适用场景对照。</p>
+            <span class="mini">教程干货 · 8 分钟阅读</span>
+          </div>
+        </article>
+        <article class="idx" data-search="澡票 价格 城市 澡堂 变迁">
+          <div class="thumb">
+            <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="澡票价格变迁配图：三张不同年代的澡票">
+              <rect width="200" height="150" fill="#f0e6d2"/>
+              <rect x="18" y="34" width="48" height="76" rx="4" fill="#fffdf7" stroke="#b5763f" stroke-width="2"/>
+              <rect x="76" y="28" width="48" height="82" rx="4" fill="#fffdf7" stroke="#2f6b5e" stroke-width="2"/>
+              <rect x="134" y="40" width="48" height="70" rx="4" fill="#fffdf7" stroke="#b5763f" stroke-width="2"/>
+              <g fill="#0f2e2a" font-family="sans-serif" font-size="10" font-weight="700">
+                <text x="27" y="58">3元</text><text x="85" y="52">8元</text><text x="143" y="64">12元</text>
+              </g>
+              <g fill="#7c8f88" font-family="sans-serif" font-size="7">
+                <text x="23" y="80">1998</text><text x="80" y="74">2012</text><text x="139" y="86">2026</text>
+              </g>
+            </svg>
+          </div>
+          <div>
+            <h3>一张澡票的三十年：从 3 元到 12 元</h3>
+            <p>我们收集了 27 张不同年份的公共浴室澡票，试图看清城市生活成本的变化。</p>
+            <span class="mini">城市探索 · 6 分钟阅读</span>
+          </div>
+        </article>
+        <article class="idx" data-search="评论区 故事 征集 父亲 打工">
+          <div class="thumb">
+            <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="观众留言拼贴配图：多个对话气泡">
+              <rect width="200" height="150" fill="#dbe9e5"/>
+              <rect x="14" y="20" width="90" height="40" rx="12" fill="#2f6b5e"/>
+              <rect x="96" y="52" width="86" height="40" rx="12" fill="#e0a233"/>
+              <rect x="30" y="96" width="86" height="36" rx="12" fill="#b5763f"/>
+              <g fill="#fffdf7" font-family="sans-serif" font-size="9">
+                <text x="24" y="42">这说的就是我爸</text>
+                <text x="106" y="74">看哭了但很平静</text>
+                <text x="40" y="118">求第二集</text>
+              </g>
+            </svg>
+          </div>
+          <div>
+            <h3>观众留言精选：他们说的“我爸也是这样”</h3>
+            <p>从 2.3 万条评论里挑出的 12 段留言，关于沉默的父亲和城市里的短暂体面。</p>
+            <span class="mini">情感故事 · 5 分钟阅读</span>
+          </div>
+        </article>
+        <article class="idx" data-search="公共空间 拍摄 伦理 隐私 指引">
+          <div class="thumb">
+            <svg viewBox="0 0 200 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="拍摄伦理指引配图：盾牌与授权文件">
+              <rect width="200" height="150" fill="#e5e9e2"/>
+              <path d="M86 26l34 14v30c0 24-20 38-34 44-14-6-34-20-34-44V40z" fill="#2f6b5e"/>
+              <path d="M72 66l10 10 18-20" stroke="#e0a233" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="128" y="68" width="52" height="58" rx="5" fill="#fffdf7" stroke="#b5763f" stroke-width="2"/>
+              <g stroke="#b8c4bf" stroke-width="3">
+                <line x1="136" y1="86" x2="172" y2="86"/><line x1="136" y1="98" x2="172" y2="98"/><line x1="136" y1="110" x2="160" y2="110"/>
+              </g>
+            </svg>
+          </div>
+          <div>
+            <h3>公共空间拍摄指引：先沟通，再开机</h3>
+            <p>授权、马赛克、回看与撤稿机制，我们把这套流程完整公开，供创作者免费下载。</p>
+            <span class="mini">行业观察 · 9 分钟阅读</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 用户评价（双列短评） -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="eyebrow">用户口碑 · 社区</span>
+          <h2 id="voicesTitle">关于浴室偶遇农民工大叔，观众这样说</h2>
+          <p>评论来自浴见影像社区真实用户，长短不一，我们保留原样。</p>
+        </div>
+      </div>
+      <div class="comments">
+        <article class="cmt quote-cmt">
+          <div class="who"><span class="dot" style="background:#e0a233">评</span><b>社区精选长评</b><time>本周</time></div>
+          <p>“我原本点开是好奇‘浴室偶遇’是不是标题党，结果看完了 18 分钟。最打动我的不是苦，而是大叔说‘周三换水所以我周三来’那种把日子过明白的劲儿。这才是真正的原创纪实。”</p>
+          <div class="stars">★★★★★</div>
+        </article>
+        <article class="cmt">
+          <div class="who"><span class="dot" style="background:#2f6b5e">林</span><b>林间小路</b><time>2 天前</time></div>
+          <p>画质很好，雾气都拍得清，收音也稳。看得出是专业团队，不是随手拍。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+        <article class="cmt">
+          <div class="who"><span class="dot" style="background:#b5763f">陈</span><b>陈皮不加糖</b><time>3 天前</time></div>
+          <p>作为在外打工的人，看第二集搓背师傅那段突然眼眶热。评论区很温和，没有嘲讽，这点也很重要。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+        <article class="cmt">
+          <div class="who"><span class="dot" style="background:#3d6f9c">阿</span><b>阿丘爱看片</b><time>4 天前</time></div>
+          <p>建议第三集节奏再快一点，前 5 分钟有点长。但整体值得收藏，已经安利给同事。</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+        <article class="cmt">
+          <div class="who"><span class="dot" style="background:#7c5fa8">M</span><b>Momo 在城市</b><time>5 天前</time></div>
+          <p>看完专门去找了那家浴室，门口确实有个卖烤红薯的摊。真实感拉满。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+        <article class="cmt">
+          <div class="who"><span class="dot" style="background:#0f2e2a">老</span><b>老李拾光</b><time>1 周前</time></div>
+          <p>最喜欢的是拍摄伦理那篇，愿意公开流程的品牌不多，值得信赖。</p>
+          <div class="stars">★★★★★</div>
+        </article>
+        <article class="cmt">
+          <div class="who"><span class="dot" style="background:#b5763f">米</span><b>米糕同学</b><time>1 周前</time></div>
+          <p>投稿通道真的会回复！我交了一个短片，三天就收到编辑建议，体验很意外。</p>
+          <div class="stars">★★★★☆</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 企业动态 + FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:var(--paper-2);border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="two-col">
+        <div>
+          <span class="eyebrow">企业动态</span>
+          <h2 id="faqTitle" style="margin-bottom:1.1rem">官方发布与内容更新</h2>
+          <ul class="timeline">
+            <li>
+              <time>2026.11.28</time>
+              <b>《浴室偶遇农民工大叔》第三集上线</b>
+              <p>新增两代打工人的对照视角，同步开放弹幕精选与观众投票。</p>
+            </li>
+            <li>
+              <time>2026.11.15</time>
+              <b>公共空间拍摄指引 v2.0 发布</b>
+              <p>补充肖像授权模板与撤稿流程，社区可免费下载。</p>
+            </li>
+            <li>
+              <time>2026.11.02</time>
+              <b>与三城文化机构达成影像档案合作</b>
+              <p>将把系列内容整理为城市公共空间影像资料，用于公共展映。</p>
+            </li>
+            <li>
+              <time>2026.10.20</time>
+              <b>创作者扶持计划第二期启动</b>
+              <p>提供拍摄补贴与剪辑指导，报名通道已开放。</p>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <span class="eyebrow">帮助中心 · FAQ</span>
+          <h2 style="margin-bottom:1.1rem">关于内容与社区，常见问题</h2>
+          <details open>
+            <summary>“浴室偶遇农民工大叔”是真实拍摄吗？</summary>
+            <p>是。所有镜头均在当事人知情并书面授权后拍摄，成片经过当事人回看确认，涉及隐私的画面已做处理。</p>
+          </details>
+          <details>
+            <summary>如何投稿我的纪录短片？</summary>
+            <p>点击页头或页脚的「投稿」按钮填写表单，编辑会在 3 个工作日内回复。我们优先考虑有真实细节、尊重拍摄对象的作品。</p>
+          </details>
+          <details>
+            <summary>作品会商用吗？版权怎么算？</summary>
+            <p>投稿作品版权归创作者所有，平台获得展示与推广授权。任何商业合作会单独签署协议并提前告知。</p>
+          </details>
+          <details>
+            <summary>能否下载视频用于教学？</summary>
+            <p>标注「可下载」的正片支持高清下载，仅限非商业教学与公益展映，需保留品牌署名。</p>
+          </details>
+          <details>
+            <summary>社区评论有什么规则？</summary>
+            <p>禁止人身攻击、地域歧视与恶意揣测当事人。评论区由社区志愿者与编辑共同维护。</p>
+          </details>
+          <details>
+            <summary>如何参与专题投票与报名？</summary>
+            <p>在专题区点击「参与投票」，登录社区账号即可。下期选题方向每月 1 日公布。</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 合作 / CTA -->
+  <section aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="color:var(--amber)">共创 · 投稿 · 合作</span>
+          <h2 id="joinTitle">和我们一起，把浴室偶遇农民工大叔拍成一座城市的长期档案</h2>
+          <p>无论你是创作者、机构还是普通观众，都可以通过投稿、报名、投票与分享参与。我们持续运营这个社区，也愿意把经验公开给每一个认真记录的人。</p>
+        </div>
+        <div class="btns">
+          <button class="btn-amber" type="button" data-modal="submitModal">立即投稿</button>
+          <button class="btn-oline" type="button" data-share="浴见影像：浴室偶遇农民工大叔系列，公共浴室口述影像计划">分享页面</button>
+        </div>
+      </div>
+      <div class="partners">
+        <div class="partner"><span></span>城市影像档案计划</div>
+        <div class="partner"><span></span>光影青年创作者基金</div>
+        <div class="partner"><span></span>街区公共文化联盟</div>
+        <div class="partner"><span></span>纪录影像共学社</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- S8 页脚 -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <span class="mk">
+            <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="浴见影像页脚标识">
+              <rect width="64" height="64" rx="14" fill="#e0a233"/>
+              <circle cx="25" cy="25" r="9" fill="#0b241f"/>
+              <path d="M10 53c4-13 13-19 23-19s19 6 23 19z" fill="#fffdf7"/>
+            </svg>
+          </span>
+          <b>浴见影像</b>
+        </div>
+        <p>浴见影像官方网站 | 原创纪实视频品牌 | 深耕城市公共空间与基层人物题材，坚持正版、高清、专业的内容标准，与创作者共同成长。</p>
+      </div>
+      <div>
+        <h3>精品内容</h3>
+        <ul>
+          <li><a href="#videos">浴室偶遇农民工大叔</a></li>
+          <li><a href="#topics">公共浴室口述影像计划</a></li>
+          <li><a href="#index">拍摄伦理指引</a></li>
+          <li><a href="#analysis">关键词深度解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <ul>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#voices">用户口碑</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#top">官方网站首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与投稿</h3>
+        <p>投稿邮箱：submit@yujian-story.example</p>
+        <p>合作咨询：partner@yujian-story.example</p>
+        <p style="margin-top:.5rem">持续运营中 · 工作日 10:00–19:00 回复</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 浴见影像官方网站 版权所有</span>
+      <span>正版原创内容 · 高清影像 · 值得信赖的品牌</span>
+      <span>备案号：示例备案 2026-000000</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="x" type="button" data-close>×</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写基本信息，编辑会在 3 个工作日内与你联系。首次投稿建议附上一个 3 分钟以内的片段。</p>
+    <input type="text" placeholder="你的昵称" id="subName">
+    <input type="text" placeholder="作品标题" id="subTitle">
+    <textarea placeholder="一句话介绍你的作品与拍摄对象（请确保已获授权）"></textarea>
+    <button class="send" type="button" id="subSend">提交投稿</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="commentModal" role="dialog" aria-modal="true" aria-labelledby="cmtTitle">
+  <div class="modal">
+    <button class="x" type="button" data-close>×</button>
+    <h3 id="cmtTitle">《浴室偶遇农民工大叔》评论摘录</h3>
+    <ul>
+      <li>“看完想起我爸，他也在这样的浴室洗了十几年。”</li>
+      <li>“周三换水所以周三来，这句太真实了。”</li>
+      <li>“希望出完整版的口述文字稿。”</li>
+      <li>“镜头很克制，没有消费苦难，点赞。”</li>
+    </ul>
+    <p class="muted" style="font-size:.82rem">共 2.3 万条评论，社区会持续清理人身攻击内容。</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="storyModal" role="dialog" aria-modal="true" aria-labelledby="storyTitle">
+  <div class="modal">
+    <button class="x" type="button" data-close>×</button>
+    <h3 id="storyTitle">品牌故事</h3>
+    <p>浴见影像成立于 2019 年，从一间 12 平方米的社区浴室开始拍摄。我们相信，真实的生活不需要夸张的包装，只要镜头放低一点、耐心多一点，普通人的故事就有力量。</p>
+    <p style="margin-top:.6rem">六年来，我们完成了 1200 余部原创短片，与 80 余位创作者长期合作，坚持正版授权与高清制作，在公共空间纪实这一垂直领域持续积累口碑。</p>
+  </div>
+</div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <button class="x" type="button" data-close>×</button>
+    <h3 id="authorTitle">作者档案</h3>
+    <p id="authorBody"></p>
+  </div>
+</div>
+
+<div class="modal-mask" id="shareModal" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <button class="x" type="button" data-close>×</button>
+    <h3 id="shareTitle">分享到</h3>
+    <p id="shareText" style="font-size:.85rem;color:rgba(15,46,42,.7);margin-bottom:.7rem"></p>
+    <ul>
+      <li>微信：复制标题后到聊天窗口粘贴</li>
+      <li>微博：复制标题后发布话题</li>
+      <li>QQ：复制标题后发送给好友</li>
+    </ul>
+    <button class="send" type="button" id="copyLinkBtn">复制标题与链接文字</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ nav.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  /* 锚点平滑滚动（留出吸顶高度） */
+  function scrollToTarget(sel){
+    var el = document.querySelector(sel);
+    if(!el) return;
+    var offset = 132;
+    var top = el.getBoundingClientRect().top + window.pageYOffset - offset;
+    window.scrollTo({ top: top, behavior: 'smooth' });
+  }
+  document.querySelectorAll('[data-scroll]').forEach(function(btn){
+    btn.addEventListener('click', function(){ scrollToTarget(btn.getAttribute('data-scroll')); });
+  });
+  document.querySelectorAll('nav.main a, a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var href = a.getAttribute('href');
+      if(href && href.charAt(0) === '#' && href.length > 1){
+        e.preventDefault();
+        scrollToTarget(href);
+      }
+    });
+  });
+
+  /* 搜索筛选反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var searchables = document.querySelectorAll('[data-search]');
+  function runSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      searchHint.style.display = 'none';
+      searchables.forEach(function(el){ el.classList.remove('hidden-by-search'); });
+      return;
+    }
+    var hit = 0;
+    searchables.forEach(function(el){
+      var text = (el.getAttribute('data-search') || '') + ' ' + el.textContent;
+      var ok = text.toLowerCase().indexOf(q.toLowerCase()) > -1;
+      el.classList.toggle('hidden-by-search', !ok);
+      if(ok) hit++;
+    });
+    searchHint.style.display = 'block';
+    searchHint.textContent = hit > 0
+      ? '「' + q + '」找到 ' + hit + ' 条相关内容，已为你筛选。'
+      : '没有找到「' + q + '」相关内容，可换个词试试，或直接投稿告诉我们。';
+  }
+  document.getElementById('searchBtn').addEventListener('click', runSearch);
+  searchInput.addEventListener('input', runSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter') runSearch(); });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      if(on){ btn.textContent = '♥ 已赞'; showToast('已点赞，感谢你的喜欢'); }
+      else { btn.textContent = '♡ 点赞'; showToast('已取消点赞'); }
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      if(on){ btn.textContent = '★ 已收藏'; showToast('已加入收藏'); }
+      else { btn.textContent = '☆ 收藏'; showToast('已取消收藏'); }
+    });
+  });
+
+  /* 弹窗系统 */
+  var modals = document.querySelectorAll('.modal-mask');
+  document.querySelectorAll('[data-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.getAttribute('data-modal');
+      var m = document.getElementById(id);
+      if(m){ m.classList.add('open'); }
+    });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      btn.closest('.modal-mask').classList.remove('open');
+    });
+  });
+  modals.forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) m.classList.remove('open'); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modals.forEach(function(m){ m.classList.remove('open'); }); }
+  });
+
+  /* 作者档案弹窗 */
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.getElementById('authorBody').textContent = btn.getAttribute('data-author');
+      document.getElementById('authorModal').classList.add('open');
+    });
+  });
+
+  /* 分享 */
+  var shareTitle = '';
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      shareTitle = btn.getAttribute('data-share');
+      document.getElementById('shareText').textContent = '标题：' + shareTitle;
+      document.getElementById('shareModal').classList.add('open');
+    });
+  });
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var text = shareTitle + '｜浴见影像官方网站';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('已复制分享文字');
+      }).catch(function(){
+        showToast('复制失败，请手动选择文字');
+      });
+    } else {
+      showToast('已准备分享文字：' + text.slice(0, 24) + '…');
+    }
+  });
+
+  /* 投稿提交 */
+  document.getElementById('subSend').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var title = document.getElementById('subTitle').value.trim();
+    if(!name || !title){
+      showToast('请填写昵称与作品标题');
+      return;
+    }
+    document.getElementById('submitModal').classList.remove('open');
+    showToast('投稿已提交，编辑会在 3 个工作日内联系你');
+    document.getElementById('subName').value = '';
+    document.getElementById('subTitle').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.pageYOffset > 520);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 数字滚动 */
+  var counted = false;
+  function countUp(){
+    if(counted) return;
+    counted = true;
+    document.querySelectorAll('[data-count]').forEach(function(el){
+      var target = parseFloat(el.getAttribute('data-count'));
+      var decimal = (el.getAttribute('data-count').indexOf('.') > -1) ? 1 : 0;
+      var start = 0, dur = 1100, t0 = null;
+      function step(t){
+        if(!t0) t0 = t;
+        var p = Math.min((t - t0) / dur, 1);
+        var val = target * (1 - Math.pow(1 - p, 3));
+        el.textContent = decimal ? val.toFixed(1) : Math.round(val);
+        if(p < 1) requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting) countUp(); });
+    }, { threshold: .4 });
+    var statsEl = document.querySelector('.stats');
+    if(statsEl) io.observe(statsEl);
+  } else {
+    countUp();
+  }
+})();
+</script>
+</body>
+  </html>
